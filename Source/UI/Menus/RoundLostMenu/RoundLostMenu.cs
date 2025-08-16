@@ -18,7 +18,7 @@ public partial class RoundLostMenu : Control
     public void OnTryAgainButtonPressed()
     {
         SceneManager.Instance.IsMenuOpen = false;
-        // Logic to restart the round
+        SignalManager.Instance.EmitSignal(nameof(SignalManager.RestartGame));
     }
 
     public void OnReturnToMainMenuButtonPressed()
